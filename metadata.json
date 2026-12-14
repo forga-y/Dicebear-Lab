@@ -1,0 +1,6 @@
+{
+  "name": "DiceBear Atelier",
+  "description": "An editorial gallery and interactive vector avatar studio built on DiceBear's modular open-source ecosystem.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
